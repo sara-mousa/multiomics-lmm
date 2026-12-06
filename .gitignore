@@ -1,0 +1,20 @@
+#Input datasets (downloaded from IBDMDB)
+01-data/*
+!01-data/.gitkeep
+*.tsv
+*.tsv.gz
+*.biom
+*biom.gz
+
+#Large intermediate & trained model binaries
+*.RData
+*.rds
+*.hdf5
+
+#RStudio & temporary files
+.Rproj.user/
+.Rhistory
+.Rapp.history
+.RDataTmp
+.Ruserdata
+.DS_Store

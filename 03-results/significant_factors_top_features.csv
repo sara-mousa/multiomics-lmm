@@ -1,0 +1,152 @@
+feature,factor,value,view
+C18n_QI12618,Factor4,0.09908301464603395,metabolomics
+C8p_QI16401,Factor4,0.08950551057121507,metabolomics
+C8p_QI16430,Factor4,0.08839219401674872,metabolomics
+C8p_QI24569,Factor4,0.08801479903190874,metabolomics
+C8p_QI17050,Factor4,0.0869463429924071,metabolomics
+C18n_QI12207,Factor4,0.08567231111335136,metabolomics
+C8p_QI17020,Factor4,0.08553192131230916,metabolomics
+C8p_QI25015,Factor4,0.08468769364226798,metabolomics
+HILp_QI12020,Factor4,-0.08095105559962305,metabolomics
+C8p_QI25505,Factor4,0.07702914700314491,metabolomics
+PWY-7111: pyruvate fermentation to isobutanol (engineered)|g__Bacteroides.s__Bacteroides_fragilis,Factor4,0.09998706533061755,metagenomics
+DTDPRHAMSYN-PWY: dTDP-L-rhamnose biosynthesis I|g__Bacteroides.s__Bacteroides_fragilis_CAG_47,Factor4,0.09864197844342297,metagenomics
+PWY-5103: L-isoleucine biosynthesis III|g__Bacteroides.s__Bacteroides_fragilis,Factor4,0.09839054368947338,metagenomics
+PWY-5695: urate biosynthesis/inosine 5'-phosphate degradation|g__Bacteroides.s__Bacteroides_fragilis,Factor4,0.09693161228339994,metagenomics
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_fragilis_CAG_47_metagenomics,Factor4,0.0968130118753406,metagenomics
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_fragilis_CAG_47_metagenomics,Factor4,0.0968130118753406,metagenomics
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_fragilis_metagenomics,Factor4,0.09673929896601438,metagenomics
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_fragilis_metagenomics,Factor4,0.09673929896601438,metagenomics
+PWY-7111: pyruvate fermentation to isobutanol (engineered)|g__Bacteroides.s__Bacteroides_fragilis_CAG_47,Factor4,0.09630469164622467,metagenomics
+BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched amino acid biosynthesis|g__Bacteroides.s__Bacteroides_fragilis,Factor4,0.09452349984009419,metagenomics
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I|g__Bacteroides.s__Bacteroides_fragilis_metatranscriptomics,Factor4,0.07038320674887794,metatranscriptomics
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_fragilis_CAG_47_metatranscriptomics,Factor4,0.06800964702100816,metatranscriptomics
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_fragilis_CAG_47_metatranscriptomics,Factor4,0.06800964702100816,metatranscriptomics
+PWY-1042: glycolysis IV (plant cytosol)|g__Bacteroides.s__Bacteroides_fragilis_metatranscriptomics,Factor4,0.06547896755568829,metatranscriptomics
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_fragilis_metatranscriptomics,Factor4,0.06371254936275672,metatranscriptomics
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_fragilis_metatranscriptomics,Factor4,0.06371254936275672,metatranscriptomics
+PWY-1042: glycolysis IV (plant cytosol)|g__Bacteroides.s__Bacteroides_fragilis_CAG_47_metatranscriptomics,Factor4,0.05790635072703446,metatranscriptomics
+PWY-6124: inosine-5'-phosphate biosynthesis II|g__Bacteroides.s__Bacteroides_fragilis_CAG_47_metatranscriptomics,Factor4,0.05733818724554981,metatranscriptomics
+VALSYN-PWY: L-valine biosynthesis|g__Bacteroides.s__Bacteroides_fragilis_metatranscriptomics,Factor4,0.05451061886841085,metatranscriptomics
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Bacteroides.s__Bacteroides_fragilis_CAG_47_metatranscriptomics,Factor4,0.054246019408453194,metatranscriptomics
+HILn_QI1931,Factor5,1,metabolomics
+C18n_QI728,Factor5,0.9945163585857871,metabolomics
+HILn_QI1184,Factor5,0.9883282249461917,metabolomics
+C18n_QI6244,Factor5,0.9769670870342021,metabolomics
+C18n_QI201,Factor5,0.9575969507909968,metabolomics
+C18n_QI1037,Factor5,0.9283230159995398,metabolomics
+HILn_QI2407,Factor5,0.9146802385667345,metabolomics
+HILn_QI2332,Factor5,0.9113950187315923,metabolomics
+HILp_QI15496,Factor5,0.9016219295574694,metabolomics
+C18n_QI1744,Factor5,0.8980160885862005,metabolomics
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|g__Eubacterium.s__Eubacterium_eligens,Factor5,0.11914634366160455,metagenomics
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|g__Eubacterium.s__Eubacterium_eligens,Factor5,0.11914634366160455,metagenomics
+VALSYN-PWY: L-valine biosynthesis|g__Eubacterium.s__Eubacterium_eligens_CAG_72,Factor5,0.1160968675190875,metagenomics
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|g__Eubacterium.s__Eubacterium_eligens_CAG_72,Factor5,0.11315851728078305,metagenomics
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|g__Eubacterium.s__Eubacterium_eligens_CAG_72,Factor5,0.11315851728078305,metagenomics
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I|g__Eubacterium.s__Eubacterium_eligens_CAG_72,Factor5,0.10756567255585613,metagenomics
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I|g__Eubacterium.s__Eubacterium_eligens,Factor5,0.10540697108386998,metagenomics
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Eubacterium.s__Eubacterium_eligens,Factor5,0.1053882983161373,metagenomics
+PWY-7111: pyruvate fermentation to isobutanol (engineered)|g__Eubacterium.s__Eubacterium_eligens_CAG_72,Factor5,0.10457512896352432,metagenomics
+DTDPRHAMSYN-PWY: dTDP-L-rhamnose biosynthesis I|g__Eubacterium.s__Eubacterium_eligens,Factor5,0.10189136383413012,metagenomics
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|g__Faecalibacterium.s__Faecalibacterium_prausnitzii,Factor5,0.05248150694416486,metatranscriptomics
+PWY-5173: superpathway of acetyl-CoA biosynthesis,Factor5,-0.046625786347486826,metatranscriptomics
+PWY-5177: glutaryl-CoA degradation|g__Faecalibacterium.s__Faecalibacterium_prausnitzii,Factor5,0.04654637649005718,metatranscriptomics
+PWY0-1296: purine ribonucleosides degradation|g__Faecalibacterium.s__Faecalibacterium_prausnitzii,Factor5,0.045029045463224414,metatranscriptomics
+"PWY-7388: octanoyl-[acyl-carrier protein] biosynthesis (mitochondria, yeast)",Factor5,-0.042925674208342104,metatranscriptomics
+FASYN-INITIAL-PWY: superpathway of fatty acid biosynthesis initiation (E. coli),Factor5,-0.04232008424008689,metatranscriptomics
+PWY-6507: 4-deoxy-L-threo-hex-4-enopyranuronate degradation|g__Faecalibacterium.s__Faecalibacterium_prausnitzii,Factor5,0.04031877908917693,metatranscriptomics
+GLUCOSE1PMETAB-PWY: glucose and glucose-1-phosphate degradation_metatranscriptomics,Factor5,-0.04025808584810362,metatranscriptomics
+PWY-6609: adenine and adenosine salvage III|g__Faecalibacterium.s__Faecalibacterium_prausnitzii,Factor5,0.03974145461832053,metatranscriptomics
+GALACTUROCAT-PWY: D-galacturonate degradation I|g__Faecalibacterium.s__Faecalibacterium_prausnitzii,Factor5,0.03941338596211544,metatranscriptomics
+HILp_QI20255,Factor6,0.11606958692923529,metabolomics
+HILp_QI21319,Factor6,0.10982400484671655,metabolomics
+HILp_QI20249,Factor6,0.10711166390658694,metabolomics
+HILp_QI20096,Factor6,0.10585706708672118,metabolomics
+HILp_QI20157,Factor6,0.09734108422292521,metabolomics
+HILp_QI22267,Factor6,0.09152478016593722,metabolomics
+HILp_QI23085,Factor6,0.08762789901464992,metabolomics
+HILp_QI22455,Factor6,0.08761098019186322,metabolomics
+HILn_QI2072,Factor6,0.08600135118521886,metabolomics
+HILp_QI22683,Factor6,0.08474382662648172,metabolomics
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor6,-0.07607265336467624,metagenomics
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor6,-0.07607265336467624,metagenomics
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor6,-0.0711995736780463,metagenomics
+PWY-7219: adenosine ribonucleotides de novo biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor6,-0.06785075310078578,metagenomics
+PWY-7663: gondoate biosynthesis (anaerobic)|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor6,-0.0673786450888624,metagenomics
+THISYNARA-PWY: superpathway of thiamin diphosphate biosynthesis III (eukaryotes)|g__Bacteroides.s__Bacteroides_xylanisolvens,Factor6,-0.0644646004799441,metagenomics
+PWY-5973: cis-vaccenate biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor6,-0.06431977184900013,metagenomics
+COA-PWY: coenzyme A biosynthesis I|g__Bacteroides.s__Bacteroides_xylanisolvens,Factor6,-0.06332412476258331,metagenomics
+PWY-7111: pyruvate fermentation to isobutanol (engineered)|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor6,-0.0627956476584727,metagenomics
+DTDPRHAMSYN-PWY: dTDP-L-rhamnose biosynthesis I|g__Bacteroides.s__Bacteroides_xylanisolvens,Factor6,-0.06274329240183493,metagenomics
+HISDEG-PWY: L-histidine degradation I|g__Alistipes.s__Alistipes_putredinis_CAG_67_metatranscriptomics,Factor6,-0.037836238666682356,metatranscriptomics
+PWY-6124: inosine-5'-phosphate biosynthesis II|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor6,-0.03480171153185882,metatranscriptomics
+HISDEG-PWY: L-histidine degradation I|g__Bacteroides.s__Bacteroides_ovatus_metatranscriptomics,Factor6,0.034684069047577676,metatranscriptomics
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor6,-0.03442441773615034,metatranscriptomics
+PWY-7663: gondoate biosynthesis (anaerobic)|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor6,-0.03352128787266338,metatranscriptomics
+PWY-5973: cis-vaccenate biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor6,-0.033387313462558244,metatranscriptomics
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor6,-0.032606099637672754,metatranscriptomics
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor6,-0.032606099637672754,metatranscriptomics
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor6,-0.032538353514133936,metatranscriptomics
+HISDEG-PWY: L-histidine degradation I|g__Alistipes.s__Alistipes_putredinis_metatranscriptomics,Factor6,-0.03194022118487022,metatranscriptomics
+HILp_QI25066,Factor10,-0.06713526498978016,metabolomics
+HILp_QI4812,Factor10,-0.0624846934573752,metabolomics
+C18n_QI13658,Factor10,-0.05891108459745992,metabolomics
+C18n_QI13770,Factor10,0.05799597731377449,metabolomics
+C8p_QI24649,Factor10,-0.056018090700864526,metabolomics
+C8p_QI27932,Factor10,-0.05581373250385949,metabolomics
+C18n_QI13574,Factor10,-0.055701830816305406,metabolomics
+C8p_QI26349,Factor10,-0.05300423313263526,metabolomics
+HILp_QI8758,Factor10,-0.05131094432503827,metabolomics
+C8p_QI29363,Factor10,-0.04913717916434292,metabolomics
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metagenomics,Factor10,0.10715589030299426,metagenomics
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metagenomics,Factor10,0.10715589030299426,metagenomics
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metagenomics,Factor10,0.10536045106714867,metagenomics
+HISTSYN-PWY: L-histidine biosynthesis|g__Bacteroides.s__Bacteroides_thetaiotaomicron,Factor10,0.10409669325791118,metagenomics
+DTDPRHAMSYN-PWY: dTDP-L-rhamnose biosynthesis I|g__Bacteroides.s__Bacteroides_thetaiotaomicron,Factor10,0.10249353360974067,metagenomics
+PWY-7663: gondoate biosynthesis (anaerobic)|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metagenomics,Factor10,0.10026463386426236,metagenomics
+VALSYN-PWY: L-valine biosynthesis|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metagenomics,Factor10,0.10011017202799966,metagenomics
+PWY-5973: cis-vaccenate biosynthesis|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metagenomics,Factor10,0.0996042466083292,metagenomics
+PWY-7111: pyruvate fermentation to isobutanol (engineered)|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metagenomics,Factor10,0.09899079761752753,metagenomics
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|g__Bacteroides.s__Bacteroides_thetaiotaomicron,Factor10,0.09897874936493702,metagenomics
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|g__Bacteroides.s__Bacteroides_thetaiotaomicron,Factor10,0.09897874936493702,metagenomics
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metatranscriptomics,Factor10,0.06499934456426557,metatranscriptomics
+PWY-6124: inosine-5'-phosphate biosynthesis II|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metatranscriptomics,Factor10,0.06303975631930174,metatranscriptomics
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metatranscriptomics,Factor10,0.061585951829224266,metatranscriptomics
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metatranscriptomics,Factor10,0.061585951829224266,metatranscriptomics
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metatranscriptomics,Factor10,0.06111951715460696,metatranscriptomics
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metatranscriptomics,Factor10,0.060734647665920224,metatranscriptomics
+PWY-6123: inosine-5'-phosphate biosynthesis I|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metatranscriptomics,Factor10,0.05860574976613168,metatranscriptomics
+HISDEG-PWY: L-histidine degradation I|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metatranscriptomics,Factor10,0.05701747841217577,metatranscriptomics
+PWY-5973: cis-vaccenate biosynthesis|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metatranscriptomics,Factor10,0.05266777252445782,metatranscriptomics
+PWY-7663: gondoate biosynthesis (anaerobic)|g__Bacteroides.s__Bacteroides_thetaiotaomicron_metatranscriptomics,Factor10,0.05226351519817581,metatranscriptomics
+C8p_QI26128,Factor11,0.11256544778106536,metabolomics
+HILp_QI16002,Factor11,0.096750342073232,metabolomics
+C8p_QI26573,Factor11,0.09553908118541637,metabolomics
+C8p_QI19316,Factor11,0.0943506890413196,metabolomics
+C8p_QI4900,Factor11,0.09421537218873656,metabolomics
+HILp_QI13466,Factor11,-0.09319875871427309,metabolomics
+C8p_QI20628,Factor11,0.09292774723634943,metabolomics
+C18n_QI13910,Factor11,0.09133382952885585,metabolomics
+HILp_QI21318,Factor11,0.09028967911874035,metabolomics
+HILp_QI20196,Factor11,0.08881352532248571,metabolomics
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor11,0.0821282224960655,metagenomics
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor11,0.0821282224960655,metagenomics
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor11,0.07888008510464684,metagenomics
+PWY-6609: adenine and adenosine salvage III|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor11,0.07699548475206612,metagenomics
+COA-PWY: coenzyme A biosynthesis I|g__Bacteroides.s__Bacteroides_xylanisolvens,Factor11,0.07678408716447978,metagenomics
+PWY-7219: adenosine ribonucleotides de novo biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor11,0.07615313919987082,metagenomics
+PWY-5030: L-histidine degradation III|g__Bacteroides.s__Bacteroides_xylanisolvens_metagenomics,Factor11,0.07575392783827958,metagenomics
+COA-PWY-1: coenzyme A biosynthesis II (mammalian)|g__Bacteroides.s__Bacteroides_xylanisolvens,Factor11,0.07518129179718265,metagenomics
+PWY-5686: UMP biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens,Factor11,0.07403064319913513,metagenomics
+HISTSYN-PWY: L-histidine biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens,Factor11,0.07340930145607652,metagenomics
+PWY-5973: cis-vaccenate biosynthesis|g__Bacteroides.s__Bacteroides_stercoris_metatranscriptomics,Factor11,-0.051869508330914686,metatranscriptomics
+PWY-7663: gondoate biosynthesis (anaerobic)|g__Bacteroides.s__Bacteroides_stercoris_metatranscriptomics,Factor11,-0.05176168793833108,metatranscriptomics
+VALSYN-PWY: L-valine biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor11,0.04892885098041205,metatranscriptomics
+PWY-6124: inosine-5'-phosphate biosynthesis II|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor11,0.04821592632740442,metatranscriptomics
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor11,0.04810852755620206,metatranscriptomics
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor11,0.04810852755620206,metatranscriptomics
+PWY-7663: gondoate biosynthesis (anaerobic)|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor11,0.04726764924641351,metatranscriptomics
+PWY-5973: cis-vaccenate biosynthesis|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor11,0.04723419611953982,metatranscriptomics
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I|g__Bacteroides.s__Bacteroides_xylanisolvens_metatranscriptomics,Factor11,0.04572695364911754,metatranscriptomics
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I|g__Bacteroides.s__Bacteroides_stercoris_metatranscriptomics,Factor11,-0.04445278685121981,metatranscriptomics
